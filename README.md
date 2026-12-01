@@ -2,11 +2,11 @@
 
 ## Internship Details
 
-* **Intern ID:** CITS3186
+* **Intern ID:** CITS8854
 * **Name:** Rushda Tazeen
 * **Domain:** Python Programming
 * **Project Name:** Universal Unit Converter
-* **Duration:** 4 Weeks
+* **Duration:** 12 Weeks
 
 ---
 
